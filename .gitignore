@@ -1,0 +1,98 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# 虚拟环境
+venv/
+.venv/
+env/
+ENV/
+conda_env/
+*.egg-info/
+
+# 环境变量和密钥
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+
+# 日志文件
+*.log
+logs/
+nohup.out
+
+# 临时文件
+tmp/
+temp/
+.cache/
+*.tmp
+*.bak
+*.swp
+
+# VSCode / IDE 配置
+.vscode/
+.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 数据文件，不想上传大文件可以忽略
+data/
+datasets/
+dataset/
+*.csv
+*.xlsx
+*.xls
+*.jsonl
+*.pkl
+*.pickle
+
+# 模型文件 / 权重文件
+models/
+checkpoints/
+weights/
+runs/
+outputs/
+wandb/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+
+# Node 项目依赖，如果有前端
+node_modules/
+dist/
+build/
+
+# 压缩包
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# 数据库
+*.db
+*.sqlite
+*.sqlite3
+
+# 远程控制项目可能包含的敏感配置
+config.local.*
+settings.local.*
+credentials.*
+secrets.*
+
+# 忽略 qqbot 文件夹
+qqbot/
+
+# 忽略环境变量文件
+.env
